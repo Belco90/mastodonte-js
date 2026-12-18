@@ -61,7 +61,7 @@
 		"lorem-ipsum": "^3.0.0"
 	},
 	"devDependencies": {
-		"@arethetypeswrong/cli": "0.18.5",
+		"@arethetypeswrong/cli": "0.18.6",
 		"@types/lodash.deburr": "4.1.9",
 		"@vitest/coverage-v8": "5.1.2",
 		"husky": "9.1.7",
